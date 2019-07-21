@@ -1,1 +1,1 @@
-Welcome to the techclicker wiki! This will be developed as the game is developed.
+Welcome to the techclicker wiki! This will be developed as the game is developed. To get started, visit the Getting Started Page!
