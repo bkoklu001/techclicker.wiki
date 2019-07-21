@@ -1,0 +1,1 @@
+The logic chip is the third item you acquire in Tech Clicker. A singular logic chip sells for $0.30.
