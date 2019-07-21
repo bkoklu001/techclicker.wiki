@@ -1,0 +1,1 @@
+The computer chip is the first item you acquire in Tech Clicker. A singular computer chip sells for 0.25 dollars.
