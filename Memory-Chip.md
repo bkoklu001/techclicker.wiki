@@ -1,0 +1,1 @@
+The memory chip is the second item you acquire in Tech Clicker. A singular chip sells for 0.25 dollars.
