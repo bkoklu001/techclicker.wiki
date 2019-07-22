@@ -2,8 +2,10 @@
 
 [Getting Started](https://github.com/bkoklu001/techclicker/wiki/Getting-Started)
 
-[Computer chip](https://github.com/bkoklu001/techclicker/wiki/Computer-chip)
+Components >
 
-[Memory chip](https://github.com/bkoklu001/techclicker/wiki/Memory-Chip)
+    [Computer chip](https://github.com/bkoklu001/techclicker/wiki/Computer-chip)
 
-[Logic chip](https://github.com/bkoklu001/techclicker/wiki/Logic-Chip)
+    [Memory chip](https://github.com/bkoklu001/techclicker/wiki/Memory-Chip)
+
+    [Logic chip](https://github.com/bkoklu001/techclicker/wiki/Logic-Chip)
