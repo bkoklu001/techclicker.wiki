@@ -1,0 +1,1 @@
+[Home](https://github.com/bkoklu001/techclicker/wiki)
