@@ -1,1 +1,1 @@
-Welcome to the Getting Started page! You will learn how to start playing tech clicker! Once you get 50 computer chip, the memory chip will unlock. Once getting 50 memory chips, you will unlock the logic chip!
+Welcome to the Getting Started page! You will learn how to start playing tech clicker! Once you get 50 computer chips, the memory chip will unlock. Once you get 50 memory chips, you will unlock the logic chip!
