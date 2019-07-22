@@ -4,8 +4,8 @@
 
 Components >
 
-    [Computer chip](https://github.com/bkoklu001/techclicker/wiki/Computer-chip)
+----[Computer chip](https://github.com/bkoklu001/techclicker/wiki/Computer-chip)
 
-    [Memory chip](https://github.com/bkoklu001/techclicker/wiki/Memory-Chip)
+----[Memory chip](https://github.com/bkoklu001/techclicker/wiki/Memory-Chip)
 
-    [Logic chip](https://github.com/bkoklu001/techclicker/wiki/Logic-Chip)
+----[Logic chip](https://github.com/bkoklu001/techclicker/wiki/Logic-Chip)
